@@ -1,0 +1,28 @@
+
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.neoncity3d'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.neoncity3d'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+
+    sourceSets {
+        main {
+            manifest.srcFile '../AndroidManifest.xml'
+            java.srcDirs = ['..']
+            assets {
+                srcDirs = ['..']
+                include 'index.html'
+            }
+        }
+    }
+}
